@@ -1,0 +1,440 @@
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background: #f8f8fc;
+    color: #19182d;
+}
+
+header {
+    background: white;
+    padding: 20px 7%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    position: sticky;
+    top: 0;
+    z-index: 10;
+    box-shadow: 0 2px 15px #00000008;
+}
+
+.logo {
+    font-size: 25px;
+    font-weight: bold;
+    color: #201c3d;
+}
+
+.logo span,
+footer span {
+    color: #8055ed;
+}
+
+nav {
+    display: flex;
+    gap: 25px;
+}
+
+nav a {
+    text-decoration: none;
+    color: #56536b;
+    font-size: 14px;
+}
+
+nav a:hover {
+    color: #8055ed;
+}
+
+.nav-btn,
+.primary-btn {
+    background: #7953e8;
+    color: white;
+    padding: 13px 20px;
+    border: none;
+    border-radius: 7px;
+    text-decoration: none;
+    cursor: pointer;
+    font-weight: bold;
+}
+
+.menu {
+    display: none;
+    border: none;
+    background: none;
+    font-size: 25px;
+    cursor: pointer;
+}
+
+.hero {
+    background: linear-gradient(120deg, #17152c, #35245f);
+    color: white;
+    padding: 110px 8%;
+    min-height: 480px;
+    display: flex;
+    align-items: center;
+}
+
+.hero-content {
+    max-width: 750px;
+}
+
+.tag {
+    color: #9879ff;
+    font-size: 11px;
+    font-weight: bold;
+    letter-spacing: 2px;
+}
+
+.hero h1 {
+    font-size: clamp(38px, 6vw, 65px);
+    line-height: 1.15;
+    margin: 25px 0;
+}
+
+.hero h1 span {
+    color: #ad94ff;
+}
+
+.hero p {
+    color: #c2bed2;
+    max-width: 550px;
+    line-height: 1.8;
+    margin-bottom: 30px;
+}
+
+.hero-buttons {
+    display: flex;
+    gap: 15px;
+    flex-wrap: wrap;
+}
+
+.secondary-btn {
+    padding: 13px 20px;
+    border: 1px solid #ffffff66;
+    border-radius: 7px;
+    color: white;
+    text-decoration: none;
+}
+
+.platforms,
+.marketplace,
+.sell {
+    padding: 75px 8%;
+}
+
+.platforms h2,
+.section-heading h2 {
+    margin-bottom: 25px;
+}
+
+.platform-grid {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 12px;
+}
+
+.platform-grid button {
+    background: white;
+    padding: 13px 20px;
+    border: 1px solid #e6e2f0;
+    border-radius: 7px;
+    cursor: pointer;
+}
+
+.platform-grid button.active,
+.platform-grid button:hover {
+    background: #7953e8;
+    color: white;
+}
+
+.marketplace {
+    background: white;
+}
+
+.section-heading {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 20px;
+    margin-bottom: 30px;
+}
+
+.inventory {
+    background: #f1edff;
+    padding: 15px 22px;
+    border-radius: 10px;
+    text-align: center;
+}
+
+.inventory strong,
+.inventory span {
+    display: block;
+}
+
+.inventory strong {
+    font-size: 27px;
+    color: #7953e8;
+}
+
+.inventory span {
+    font-size: 11px;
+}
+
+#search {
+    width: 100%;
+    padding: 15px;
+    border: 1px solid #e5e2ed;
+    border-radius: 7px;
+    margin-bottom: 25px;
+}
+
+.account-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 20px;
+}
+
+.account-card {
+    background: white;
+    border: 1px solid #eeeaf5;
+    border-radius: 12px;
+    overflow: hidden;
+    transition: .3s;
+}
+
+.account-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 10px 30px #00000010;
+}
+
+.account-image {
+    height: 140px;
+    display: grid;
+    place-items: center;
+    color: white;
+    font-weight: bold;
+    font-size: 23px;
+}
+
+.instagram {
+    background: linear-gradient(135deg, #f8a35c, #c33d92, #7749ca);
+}
+
+.tiktok {
+    background: linear-gradient(135deg, #151b24, #475461);
+}
+
+.youtube {
+    background: linear-gradient(135deg, #fa6b61, #b51e37);
+}
+
+.facebook {
+    background: linear-gradient(135deg, #4c91ed, #204eac);
+}
+
+.account-info {
+    padding: 20px;
+}
+
+.account-info span {
+    font-size: 11px;
+    color: #8055ed;
+}
+
+.account-info h3 {
+    margin: 12px 0;
+    font-size: 17px;
+}
+
+.account-info p {
+    font-size: 12px;
+    color: #777;
+    margin: 8px 0;
+}
+
+.details-btn {
+    width: 100%;
+    margin-top: 15px;
+    padding: 12px;
+    background: #211d3b;
+    color: white;
+    border: none;
+    border-radius: 6px;
+    cursor: pointer;
+}
+
+.notice {
+    margin-top: 20px;
+    font-size: 11px;
+    line-height: 1.7;
+    color: #777;
+}
+
+.growth {
+    background: #201c39;
+    color: white;
+    padding: 85px 8%;
+}
+
+.growth-content {
+    max-width: 650px;
+    margin: auto;
+}
+
+.growth h2,
+.sell h2 {
+    font-size: 38px;
+    margin: 20px 0;
+}
+
+.growth p,
+.sell p {
+    line-height: 1.8;
+    margin-bottom: 20px;
+    color: #c5c1d1;
+}
+
+form {
+    display: grid;
+    gap: 12px;
+}
+
+form label {
+    font-size: 13px;
+}
+
+input,
+select,
+textarea {
+    width: 100%;
+    padding: 14px;
+    border: 1px solid #ddd9e8;
+    border-radius: 7px;
+    font: inherit;
+    font-size: 13px;
+}
+
+.growth input,
+.growth select {
+    background: white;
+}
+
+.sell {
+    background: #f8f7fc;
+}
+
+.sell p {
+    color: #777;
+    max-width: 650px;
+}
+
+.sell form {
+    max-width: 650px;
+    background: white;
+    padding: 25px;
+    border-radius: 12px;
+    box-shadow: 0 5px 25px #00000008;
+}
+
+.consent {
+    display: flex;
+    align-items: flex-start;
+    gap: 10px;
+    color: #666;
+    line-height: 1.5;
+}
+
+.consent input {
+    width: auto;
+    margin-top: 3px;
+}
+
+footer {
+    background: #17152c;
+    color: white;
+    padding: 40px 8%;
+    text-align: center;
+}
+
+footer h2 {
+    margin-bottom: 12px;
+}
+
+footer p {
+    color: #aaa6bb;
+    font-size: 12px;
+    margin: 10px 0;
+}
+
+@media (max-width: 850px) {
+    .account-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    header {
+        padding: 18px 5%;
+    }
+
+    nav {
+        gap: 12px;
+    }
+}
+
+@media (max-width: 600px) {
+    header {
+        flex-wrap: wrap;
+    }
+
+    nav {
+        display: none;
+        flex-direction: column;
+        width: 100%;
+        padding-top: 20px;
+    }
+
+    nav.show {
+        display: flex;
+    }
+
+    .menu {
+        display: block;
+    }
+
+    .nav-btn {
+        display: none;
+    }
+
+    .hero {
+        padding: 75px 6%;
+    }
+
+    .hero h1 {
+        font-size: 40px;
+    }
+
+    .section-heading {
+        align-items: flex-start;
+        flex-direction: column;
+    }
+
+    .account-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .platform-grid button {
+        flex: 1 1 40%;
+    }
+
+    .growth h2,
+    .sell h2 {
+        font-size: 31px;
+    }
+}
