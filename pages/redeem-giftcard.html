@@ -1,0 +1,283 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <title>Redeem Gift Card | D'jigsgigs</title>
+
+  <link rel="stylesheet" href="../style.css">
+  <link rel="stylesheet" href="../css/redeem-giftcard.css">
+</head>
+
+<body>
+
+<header class="site-header">
+  <div class="container header-inner">
+    <a href="../index.html" class="logo">D'jigs<span>gigs</span></a>
+
+    <nav class="main-nav">
+      <a href="../index.html">Home</a>
+      <a href="marketplace.html">Marketplace</a>
+      <a href="giftcards.html">Gift Cards</a>
+      <a href="redeem-giftcard.html">Redeem Card</a>
+      <a href="growth-studio.html">Growth Studio</a>
+      <a href="rewards.html">Rewards</a>
+    </nav>
+
+    <div class="header-actions">
+      <a href="login.html" class="btn btn-outline">Sign in</a>
+      <a href="register.html" class="btn btn-primary">Get started</a>
+    </div>
+  </div>
+</header>
+
+<main class="redeem-page">
+
+  <section class="redeem-hero">
+    <div class="container">
+      <span class="eyebrow">GIFT CARD EXCHANGE</span>
+      <h1>Redeem your <span>gift card.</span></h1>
+      <p>
+        Submit an exchange request, receive a reference number
+        and follow your transaction progress.
+      </p>
+    </div>
+  </section>
+
+  <section class="container redeem-content">
+
+    <div class="redeem-form-area">
+
+      <div class="form-heading">
+        <span class="eyebrow">NEW EXCHANGE REQUEST</span>
+        <h2>Gift card information</h2>
+        <p>Provide the basic details of the card you want to exchange.</p>
+      </div>
+
+      <form id="redeemForm">
+
+        <div class="form-grid">
+
+          <div class="form-field">
+            <label for="brand">Gift card brand</label>
+            <select id="brand" required>
+              <option value="">Select brand</option>
+              <option>Apple Gift Card</option>
+              <option>Amazon Gift Card</option>
+              <option>Steam Gift Card</option>
+              <option>Google Play Gift Card</option>
+              <option>iTunes Gift Card</option>
+              <option>Other</option>
+            </select>
+          </div>
+
+          <div class="form-field">
+            <label for="country">Card country</label>
+            <select id="country" required>
+              <option value="">Select country</option>
+              <option>United States</option>
+              <option>United Kingdom</option>
+              <option>Canada</option>
+              <option>Australia</option>
+              <option>Other</option>
+            </select>
+          </div>
+
+          <div class="form-field">
+            <label for="cardType">Card format</label>
+            <select id="cardType" required>
+              <option value="">Select format</option>
+              <option>Digital</option>
+              <option>Physical</option>
+            </select>
+          </div>
+
+          <div class="form-field">
+            <label for="amount">Card denomination</label>
+            <input
+              type="number"
+              id="amount"
+              min="1"
+              step="0.01"
+              placeholder="Enter card value"
+              required
+            >
+          </div>
+
+          <div class="form-field full-width">
+            <label for="email">Contact email</label>
+            <input
+              type="email"
+              id="email"
+              placeholder="Enter your email address"
+              required
+            >
+          </div>
+
+          <div class="form-field full-width">
+            <label for="notes">Additional information (optional)</label>
+            <textarea
+              id="notes"
+              rows="4"
+              placeholder="Add any relevant information about your card. Do not enter PINs or claim codes."
+            ></textarea>
+          </div>
+
+        </div>
+
+        <div class="security-notice">
+          <strong>Protect your gift card.</strong>
+          <p>
+            Never enter your gift card PIN, claim code or redemption
+            credentials in this demonstration form. A secure,
+            authenticated submission process will be implemented
+            before real exchanges are accepted.
+          </p>
+        </div>
+
+        <label class="terms-check">
+          <input type="checkbox" id="agree" required>
+          <span>
+            I confirm that the information provided is accurate
+            and that I am authorized to submit this card.
+          </span>
+        </label>
+
+        <button type="submit" class="btn btn-primary submit-button">
+          Submit demo request
+        </button>
+
+      </form>
+
+      <div class="submission-result" id="submissionResult" hidden>
+        <div class="success-icon">✓</div>
+        <h3>Demo request created</h3>
+        <p>Your demonstration reference number is:</p>
+        <strong id="referenceNumber"></strong>
+        <p class="result-note">
+          This is a local demonstration only. No real exchange
+          request has been submitted or stored on a server.
+        </p>
+        <button type="button" class="btn btn-outline" id="trackCreated">
+          View transaction status
+        </button>
+      </div>
+
+    </div>
+
+    <aside class="tracking-panel" id="tracking">
+
+      <span class="eyebrow">TRANSACTION TRACKING</span>
+      <h2>Track your request</h2>
+
+      <p>
+        Enter a reference number generated by this demo in the
+        current browser session.
+      </p>
+
+      <form id="trackingForm">
+
+        <label for="trackingReference">Transaction reference</label>
+
+        <input
+          type="text"
+          id="trackingReference"
+          placeholder="Example: DJG-123456"
+          required
+        >
+
+        <button type="submit" class="btn btn-primary">
+          Track transaction
+        </button>
+
+      </form>
+
+      <div class="tracking-result" id="trackingResult" hidden>
+        <h3>Transaction information</h3>
+
+        <div class="tracking-reference">
+          <span>Reference</span>
+          <strong id="displayReference"></strong>
+        </div>
+
+        <div class="status-line">
+          <span>Status</span>
+          <strong class="status-label">Demo submitted</strong>
+        </div>
+
+        <p>
+          Your demo request has been recorded temporarily in this
+          browser session. Server-based tracking will be connected
+          when the backend is developed.
+        </p>
+      </div>
+
+      <div class="tracking-help">
+        <h3>Need assistance?</h3>
+        <p>
+          Our future support centre will help customers with
+          exchange enquiries and transaction updates.
+        </p>
+        <a href="contact.html">Contact support →</a>
+      </div>
+
+    </aside>
+
+  </section>
+
+  <section class="container exchange-status-section">
+
+    <span class="eyebrow">EXCHANGE PROCESS</span>
+    <h2>How transaction statuses will work</h2>
+
+    <div class="status-grid">
+
+      <article>
+        <span>01</span>
+        <h3>Submitted</h3>
+        <p>Exchange request received.</p>
+      </article>
+
+      <article>
+        <span>02</span>
+        <h3>Under review</h3>
+        <p>Request is being checked.</p>
+      </article>
+
+      <article>
+        <span>03</span>
+        <h3>Verification required</h3>
+        <p>Additional secure verification may be necessary.</p>
+      </article>
+
+      <article>
+        <span>04</span>
+        <h3>Processing payment</h3>
+        <p>Approved exchange is being processed.</p>
+      </article>
+
+      <article>
+        <span>05</span>
+        <h3>Completed</h3>
+        <p>Exchange has been completed.</p>
+      </article>
+
+    </div>
+
+  </section>
+
+</main>
+
+<footer class="site-footer">
+  <div class="container">
+    <p>© <span id="currentYear"></span> D'jigsgigs. All rights reserved.</p>
+  </div>
+</footer>
+
+<script src="../script.js"></script>
+<script src="../js/redeem-giftcard.js"></script>
+
+</body>
+</html>
