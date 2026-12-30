@@ -1,0 +1,156 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Create your D'jigsgigs account and access digital products, services and rewards.">
+  <title>Create Account | D'jigsgigs</title>
+  <link rel="stylesheet" href="../style.css">
+  <link rel="stylesheet" href="../css/auth.css">
+</head>
+<body class="auth-body">
+
+  <main class="auth-layout">
+
+    <section class="auth-visual">
+      <a href="../index.html" class="auth-brand">
+        <img src="../assets/djigsgigs-logo.png" alt="D'jigsgigs logo">
+        <span>D'jigs<strong>gigs</strong></span>
+      </a>
+
+      <div class="auth-visual-content">
+        <span class="eyebrow">YOUR DIGITAL WORLD, CONNECTED</span>
+        <h1>Make your next move <span>count.</span></h1>
+        <p>
+          Discover digital products, access useful services,
+          trade eligible gift cards and unlock rewards.
+        </p>
+
+        <div class="auth-feature-list">
+          <div>✦ One account, multiple opportunities</div>
+          <div>✦ Explore products and digital services</div>
+          <div>✦ Earn rewards as you engage</div>
+        </div>
+      </div>
+
+      <span class="auth-side-note">D'JIGSGIGS — MOVE DIFFERENT.</span>
+    </section>
+
+    <section class="auth-form-side">
+
+      <div class="auth-mobile-brand">
+        <a href="../index.html">
+          <img src="../assets/djigsgigs-logo.png" alt="D'jigsgigs logo">
+          D'jigsgigs
+        </a>
+      </div>
+
+      <div class="auth-form-container">
+
+        <div class="auth-heading">
+          <span class="eyebrow">GET STARTED</span>
+          <h2>Create your account</h2>
+          <p>Join D'jigsgigs and get moving.</p>
+        </div>
+
+        <form id="registerForm" novalidate>
+
+          <div class="auth-field">
+            <label for="fullName">Full name</label>
+            <input
+              type="text"
+              id="fullName"
+              name="fullName"
+              placeholder="Enter your full name"
+              autocomplete="name"
+              required
+            >
+            <small class="field-error" id="fullNameError"></small>
+          </div>
+
+          <div class="auth-field">
+            <label for="registerEmail">Email address</label>
+            <input
+              type="email"
+              id="registerEmail"
+              name="email"
+              placeholder="you@example.com"
+              autocomplete="email"
+              required
+            >
+            <small class="field-error" id="registerEmailError"></small>
+          </div>
+
+          <div class="auth-field">
+            <label for="registerPassword">Create password</label>
+            <div class="password-wrapper">
+              <input
+                type="password"
+                id="registerPassword"
+                name="password"
+                placeholder="At least 8 characters"
+                autocomplete="new-password"
+                required
+                minlength="8"
+              >
+              <button type="button" class="password-toggle" data-target="registerPassword">
+                Show
+              </button>
+            </div>
+            <small class="field-hint">Use at least 8 characters.</small>
+            <small class="field-error" id="registerPasswordError"></small>
+          </div>
+
+          <div class="auth-field">
+            <label for="confirmPassword">Confirm password</label>
+            <div class="password-wrapper">
+              <input
+                type="password"
+                id="confirmPassword"
+                name="confirmPassword"
+                placeholder="Enter your password again"
+                autocomplete="new-password"
+                required
+              >
+              <button type="button" class="password-toggle" data-target="confirmPassword">
+                Show
+              </button>
+            </div>
+            <small class="field-error" id="confirmPasswordError"></small>
+          </div>
+
+          <label class="auth-checkbox">
+            <input type="checkbox" id="acceptTerms">
+            <span>
+              I agree to the <a href="terms.html">Terms of Service</a>
+              and <a href="privacy.html">Privacy Policy</a>.
+            </span>
+          </label>
+          <small class="field-error" id="termsError"></small>
+
+          <button type="submit" class="auth-submit">
+            Create account <span>↗</span>
+          </button>
+
+          <div class="auth-feedback" id="registerFeedback" aria-live="polite"></div>
+
+        </form>
+
+        <p class="auth-switch">
+          Already have an account?
+          <a href="login.html">Sign in</a>
+        </p>
+
+        <p class="auth-demo-note">
+          Account registration will become available when secure backend authentication is connected.
+        </p>
+
+      </div>
+    </section>
+
+  </main>
+
+  <script src="../js/auth.js"></script>
+</body>
+</html>
