@@ -1,0 +1,280 @@
+
+.gift-hero {
+  padding: 100px 0;
+  background:
+    radial-gradient(circle at 80% 30%, rgba(165, 125, 255, .18), transparent 35%),
+    linear-gradient(135deg, #171126, #0d0b13);
+}
+
+.gift-hero-content {
+  max-width: 760px;
+}
+
+.eyebrow {
+  color: var(--lime);
+  font-size: 11px;
+  font-weight: 700;
+  letter-spacing: 2px;
+}
+
+.gift-hero h1 {
+  font-family: var(--font-heading);
+  font-size: clamp(40px, 7vw, 70px);
+  line-height: 1.1;
+  margin: 20px 0;
+}
+
+.gift-hero h1 span {
+  color: var(--lime);
+}
+
+.gift-hero p {
+  max-width: 570px;
+  color: var(--muted);
+  line-height: 1.8;
+  margin-bottom: 30px;
+}
+
+.rate-section {
+  padding-top: 85px;
+  padding-bottom: 75px;
+}
+
+.rate-intro {
+  margin-bottom: 30px;
+}
+
+.rate-intro h2,
+.section-heading h2 {
+  font-family: var(--font-heading);
+  font-size: 32px;
+  margin: 12px 0;
+}
+
+.rate-intro p {
+  color: var(--muted);
+  line-height: 1.7;
+}
+
+.rate-calculator {
+  padding: 30px;
+  background: #171421;
+  border: 1px solid var(--border);
+  border-radius: 20px;
+}
+
+.calculator-fields {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 22px;
+}
+
+.field {
+  display: grid;
+  gap: 9px;
+}
+
+.field label {
+  font-size: 13px;
+  font-weight: 600;
+}
+
+.field input,
+.field select {
+  width: 100%;
+  padding: 15px;
+  background: #0f0d17;
+  border: 1px solid var(--border);
+  border-radius: 10px;
+  color: white;
+  outline: none;
+}
+
+.field input:focus,
+.field select:focus {
+  border-color: var(--lime);
+}
+
+.rate-result {
+  margin-top: 30px;
+  padding: 25px;
+  background: rgba(180, 255, 100, .06);
+  border: 1px solid rgba(180, 255, 100, .16);
+  border-radius: 15px;
+}
+
+.rate-result > span {
+  color: var(--muted);
+  font-size: 13px;
+}
+
+.rate-result h2 {
+  font-family: var(--font-heading);
+  font-size: 40px;
+  color: var(--lime);
+  margin: 12px 0;
+}
+
+.rate-result p {
+  color: var(--muted);
+  font-size: 13px;
+  margin-bottom: 20px;
+}
+
+.rate-disclaimer {
+  color: var(--muted);
+  font-size: 11px;
+  line-height: 1.7;
+  margin-top: 20px;
+}
+
+.supported-section {
+  padding: 45px 0 80px;
+}
+
+.gift-card-grid {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 18px;
+}
+
+.gift-brand-card {
+  padding: 22px;
+  border: 1px solid var(--border);
+  border-radius: 16px;
+  background: #15121e;
+}
+
+.brand-logo {
+  width: 55px;
+  height: 55px;
+  display: grid;
+  place-items: center;
+  border-radius: 14px;
+  font-size: 27px;
+  font-weight: 700;
+  margin-bottom: 20px;
+}
+
+.apple-logo {
+  background: #dedee4;
+  color: #111;
+}
+
+.amazon-logo {
+  background: #ffb54a;
+  color: #111;
+}
+
+.steam-logo {
+  background: #315c83;
+  color: white;
+}
+
+.google-logo {
+  background: #f2f2f2;
+  color: #4285f4;
+}
+
+.gift-brand-card h3 {
+  font-size: 15px;
+}
+
+.gift-brand-card p {
+  color: var(--muted);
+  font-size: 12px;
+}
+
+.gift-brand-card > span {
+  display: block;
+  color: var(--lime);
+  font-size: 10px;
+  line-height: 1.6;
+  margin-top: 15px;
+}
+
+.exchange-process {
+  padding-top: 55px;
+  padding-bottom: 80px;
+}
+
+.process-grid {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 20px;
+}
+
+.process-grid article {
+  padding: 23px;
+  border: 1px solid var(--border);
+  border-radius: 15px;
+}
+
+.process-number {
+  color: var(--lime);
+  font-family: var(--font-heading);
+  font-size: 25px;
+  font-weight: 700;
+}
+
+.process-grid h3 {
+  font-size: 15px;
+  margin-top: 20px;
+}
+
+.process-grid p {
+  color: var(--muted);
+  font-size: 12px;
+  line-height: 1.7;
+}
+
+.gift-cta {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 25px;
+  padding: 40px;
+  margin-bottom: 80px;
+  border-radius: 20px;
+  background: linear-gradient(120deg, #211a36, #171421);
+  border: 1px solid var(--border);
+}
+
+.gift-cta h2 {
+  font-family: var(--font-heading);
+  font-size: 28px;
+  margin: 12px 0;
+}
+
+.gift-cta p {
+  color: var(--muted);
+  font-size: 13px;
+}
+
+@media (max-width: 850px) {
+  .gift-card-grid,
+  .process-grid {
+    grid-template-columns: 1fr 1fr;
+  }
+}
+
+@media (max-width: 550px) {
+  .gift-hero {
+    padding: 75px 0;
+  }
+
+  .calculator-fields {
+    grid-template-columns: 1fr;
+  }
+
+  .gift-card-grid,
+  .process-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .gift-cta {
+    flex-direction: column;
+    align-items: flex-start;
+    padding: 25px;
+  }
+}
