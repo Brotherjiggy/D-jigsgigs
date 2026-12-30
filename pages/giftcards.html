@@ -1,0 +1,240 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <title>Gift Card Exchange | D'jigsgigs</title>
+
+  <link rel="stylesheet" href="../style.css">
+  <link rel="stylesheet" href="../css/giftcards.css">
+</head>
+
+<body>
+
+<header class="site-header">
+  <div class="container header-inner">
+    <a href="../index.html" class="logo">D'jigs<span>gigs</span></a>
+
+    <nav class="main-nav">
+      <a href="../index.html">Home</a>
+      <a href="marketplace.html">Marketplace</a>
+      <a href="giftcards.html">Gift Cards</a>
+      <a href="growth-studio.html">Growth Studio</a>
+      <a href="rewards.html">Rewards</a>
+    </nav>
+
+    <div class="header-actions">
+      <a href="login.html" class="btn btn-outline">Sign in</a>
+      <a href="register.html" class="btn btn-primary">Get started</a>
+    </div>
+  </div>
+</header>
+
+<main>
+
+  <section class="gift-hero">
+    <div class="container gift-hero-content">
+      <span class="eyebrow">THE DIGITAL EXCHANGE</span>
+
+      <h1>Turn your gift cards into <span>value.</span></h1>
+
+      <p>
+        Check estimated gift card rates, explore supported brands
+        and prepare your exchange through one convenient platform.
+      </p>
+
+      <a href="#rate-calculator" class="btn btn-primary">
+        Check gift card rates
+      </a>
+    </div>
+  </section>
+
+  <section class="rate-section container" id="rate-calculator">
+
+    <div class="rate-intro">
+      <span class="eyebrow">RATE CHECKER</span>
+      <h2>Calculate your gift card value</h2>
+      <p>
+        Select your card details to see an illustrative exchange estimate.
+      </p>
+    </div>
+
+    <div class="rate-calculator">
+
+      <div class="calculator-fields">
+
+        <div class="field">
+          <label for="giftBrand">Gift card brand</label>
+          <select id="giftBrand">
+            <option value="apple">Apple Gift Card</option>
+            <option value="amazon">Amazon Gift Card</option>
+            <option value="steam">Steam Gift Card</option>
+            <option value="google">Google Play Gift Card</option>
+            <option value="itunes">iTunes Gift Card</option>
+          </select>
+        </div>
+
+        <div class="field">
+          <label for="giftCountry">Card country</label>
+          <select id="giftCountry">
+            <option value="US">United States</option>
+            <option value="UK">United Kingdom</option>
+            <option value="CA">Canada</option>
+            <option value="AU">Australia</option>
+          </select>
+        </div>
+
+        <div class="field">
+          <label for="giftType">Card type</label>
+          <select id="giftType">
+            <option value="digital">Digital</option>
+            <option value="physical">Physical</option>
+          </select>
+        </div>
+
+        <div class="field">
+          <label for="giftAmount">Card denomination</label>
+          <input
+            type="number"
+            id="giftAmount"
+            min="1"
+            step="0.01"
+            placeholder="Enter card amount"
+          >
+        </div>
+
+      </div>
+
+      <div class="rate-result">
+
+        <span>Illustrative estimated value</span>
+
+        <h2 id="giftEstimate">$0.00</h2>
+
+        <p id="rateMessage">
+          Enter your card denomination to calculate an estimate.
+        </p>
+
+        <button class="btn btn-primary" id="calculateRate">
+          Calculate estimate
+        </button>
+
+      </div>
+
+      <p class="rate-disclaimer">
+        These are demonstration rates, not live exchange quotations.
+        Actual rates will depend on card verification, country,
+        denomination, card type and market conditions.
+      </p>
+
+    </div>
+
+  </section>
+
+  <section class="supported-section container">
+
+    <div class="section-heading">
+      <div>
+        <span class="eyebrow">SUPPORTED CATEGORIES</span>
+        <h2>Explore gift cards</h2>
+      </div>
+    </div>
+
+    <div class="gift-card-grid">
+
+      <article class="gift-brand-card">
+        <div class="brand-logo apple-logo">A</div>
+        <h3>Apple Gift Card</h3>
+        <p>Digital and physical cards</p>
+        <span>Availability subject to verification</span>
+      </article>
+
+      <article class="gift-brand-card">
+        <div class="brand-logo amazon-logo">a</div>
+        <h3>Amazon Gift Card</h3>
+        <p>Multiple regional categories</p>
+        <span>Availability subject to verification</span>
+      </article>
+
+      <article class="gift-brand-card">
+        <div class="brand-logo steam-logo">S</div>
+        <h3>Steam Gift Card</h3>
+        <p>Gaming gift cards</p>
+        <span>Availability subject to verification</span>
+      </article>
+
+      <article class="gift-brand-card">
+        <div class="brand-logo google-logo">G</div>
+        <h3>Google Play</h3>
+        <p>Digital entertainment cards</p>
+        <span>Availability subject to verification</span>
+      </article>
+
+    </div>
+
+  </section>
+
+  <section class="exchange-process container">
+
+    <div class="rate-intro">
+      <span class="eyebrow">HOW IT WORKS</span>
+      <h2>Your exchange journey</h2>
+    </div>
+
+    <div class="process-grid">
+
+      <article>
+        <span class="process-number">01</span>
+        <h3>Select your card</h3>
+        <p>Choose the brand, country, denomination and card type.</p>
+      </article>
+
+      <article>
+        <span class="process-number">02</span>
+        <h3>Review your estimate</h3>
+        <p>Check the indicative exchange value before proceeding.</p>
+      </article>
+
+      <article>
+        <span class="process-number">03</span>
+        <h3>Submit securely</h3>
+        <p>Use the verified exchange process to submit your request.</p>
+      </article>
+
+      <article>
+        <span class="process-number">04</span>
+        <h3>Track your transaction</h3>
+        <p>Follow verification and payment updates in your account.</p>
+      </article>
+
+    </div>
+
+  </section>
+
+  <section class="gift-cta container">
+    <div>
+      <span class="eyebrow">READY TO GET STARTED?</span>
+      <h2>Your digital exchange starts here.</h2>
+      <p>Create an account to access your future exchange dashboard.</p>
+    </div>
+
+    <a href="register.html" class="btn btn-primary">
+      Create account
+    </a>
+  </section>
+
+</main>
+
+<footer class="site-footer">
+  <div class="container">
+    <p>© <span id="currentYear"></span> D'jigsgigs. All rights reserved.</p>
+  </div>
+</footer>
+
+<script src="../script.js"></script>
+<script src="../js/giftcards.js"></script>
+
+</body>
+</html>
