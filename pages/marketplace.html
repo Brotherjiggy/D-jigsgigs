@@ -1,0 +1,236 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#171321">
+  <title>Marketplace | D'jigsgigs</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800&family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="../style.css">
+  <link rel="stylesheet" href="../css/marketplace.css">
+</head>
+<body>
+
+  <header class="site-header">
+    <div class="container nav-container">
+      <a href="../index.html" class="brand">
+        <span class="brand-mark">D<span>.</span></span>
+        <span>D'jigsgigs</span>
+      </a>
+
+      <button class="menu-toggle" id="menuToggle" aria-label="Open navigation" aria-expanded="false">
+        <span></span><span></span><span></span>
+      </button>
+
+      <nav class="main-nav" id="mainNav">
+        <a href="marketplace.html" class="active-link">Marketplace</a>
+        <a href="giftcards.html">Gift Cards</a>
+        <a href="growth-studio.html">Growth Studio</a>
+        <a href="rewards.html">Rewards</a>
+        <a href="../index.html#how-it-works">How it works</a>
+      </nav>
+
+      <div class="nav-actions">
+        <a href="login.html" class="login-link">Log in</a>
+        <a href="register.html" class="button button-small button-primary">Get started ↗</a>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <section class="market-hero">
+      <div class="container">
+        <div class="market-breadcrumb">
+          <a href="../index.html">Home</a> / Marketplace
+        </div>
+
+        <span class="section-kicker">DISCOVER THE DIGITAL ECONOMY</span>
+        <h1>Explore the <span>marketplace.</span></h1>
+        <p>Discover digital products and services from D'jigsgigs and approved independent sellers.</p>
+
+        <div class="market-search">
+          <span>⌕</span>
+          <input type="search" id="productSearch" placeholder="Search products, services or categories..." aria-label="Search products">
+          <button id="searchButton">Search</button>
+        </div>
+
+        <div class="market-highlights">
+          <span>✦ Multiple product categories</span>
+          <span>✦ Platform and independent sellers</span>
+          <span>✦ International marketplace</span>
+        </div>
+      </div>
+    </section>
+
+    <section class="market-content">
+      <div class="container">
+        <div class="market-toolbar">
+          <div>
+            <span class="section-kicker">BROWSE PRODUCTS</span>
+            <h2>Find what you need.</h2>
+          </div>
+
+          <div class="sort-control">
+            <label for="sortProducts">Sort by</label>
+            <select id="sortProducts">
+              <option value="featured">Featured</option>
+              <option value="low">Price: Low to high</option>
+              <option value="high">Price: High to low</option>
+              <option value="name">Name: A to Z</option>
+            </select>
+          </div>
+        </div>
+
+        <div class="market-layout">
+          <aside class="market-sidebar">
+            <div class="filter-heading">
+              <h3>Categories</h3>
+              <button id="clearFilters">Clear</button>
+            </div>
+
+            <div class="category-filters">
+              <button class="filter-button active" data-category="all">
+                <span>✦</span> All products <span class="filter-count">04</span>
+              </button>
+              <button class="filter-button" data-category="social">
+                <span>◎</span> Social media
+              </button>
+              <button class="filter-button" data-category="voip">
+                <span>⌁</span> VoIP numbers
+              </button>
+              <button class="filter-button" data-category="vpn">
+                <span>◈</span> VPN services
+              </button>
+              <button class="filter-button" data-category="digital">
+                <span>✧</span> Digital products
+              </button>
+            </div>
+
+            <div class="seller-filter">
+              <h3>Seller type</h3>
+              <label><input type="checkbox" value="platform" class="seller-checkbox"> D'jigsgigs</label>
+              <label><input type="checkbox" value="vendor" class="seller-checkbox"> Independent sellers</label>
+            </div>
+
+            <div class="market-sidebar-note">
+              <span>✦</span>
+              <p>All third-party sellers must complete the platform's approval process before listing products.</p>
+            </div>
+          </aside>
+
+          <div class="market-results">
+            <div class="results-top">
+              <p><strong id="resultCount">4</strong> products found</p>
+              <span class="demo-label">DEMO CATALOGUE</span>
+            </div>
+
+            <div class="product-grid" id="productGrid">
+
+              <article class="product-card" data-category="vpn" data-seller="platform" data-price="12" data-name="Secure VPN Monthly">
+                <div class="product-image product-image-vpn">
+                  <span class="product-category-tag">VPN SERVICE</span>
+                  <div class="product-art-symbol">◈</div>
+                  <span class="product-art-caption">PRIVATE CONNECTION</span>
+                </div>
+                <div class="product-details">
+                  <div class="product-meta"><span>D'jigsgigs</span><span class="seller-type">Platform store</span></div>
+                  <h3>Secure VPN Monthly</h3>
+                  <p>Monthly privacy subscription with supported device and country details.</p>
+                  <div class="product-bottom"><strong>$12.00</strong><a href="product-details.html?product=vpn-monthly">View details ↗</a></div>
+                </div>
+              </article>
+
+              <article class="product-card" data-category="voip" data-seller="vendor" data-price="18" data-name="Business VoIP Subscription">
+                <div class="product-image product-image-voip">
+                  <span class="product-category-tag">VOIP SERVICE</span>
+                  <div class="product-art-symbol">+01</div>
+                  <span class="product-art-caption">GLOBAL CONNECTIVITY</span>
+                </div>
+                <div class="product-details">
+                  <div class="product-meta"><span>Verified vendor</span><span class="seller-type">Independent seller</span></div>
+                  <h3>Business VoIP Subscription</h3>
+                  <p>Business communication subscription through a legitimate telecom provider.</p>
+                  <div class="product-bottom"><strong>$18.00</strong><a href="product-details.html?product=business-voip">View details ↗</a></div>
+                </div>
+              </article>
+
+              <article class="product-card" data-category="digital" data-seller="platform" data-price="25" data-name="Digital Productivity Bundle">
+                <div class="product-image product-image-digital">
+                  <span class="product-category-tag">DIGITAL PRODUCT</span>
+                  <div class="product-art-symbol">✧</div>
+                  <span class="product-art-caption">WORK SMARTER</span>
+                </div>
+                <div class="product-details">
+                  <div class="product-meta"><span>D'jigsgigs</span><span class="seller-type">Platform store</span></div>
+                  <h3>Digital Productivity Bundle</h3>
+                  <p>A demonstration listing for eligible productivity tools and digital resources.</p>
+                  <div class="product-bottom"><strong>$25.00</strong><a href="product-details.html?product=productivity-bundle">View details ↗</a></div>
+                </div>
+              </article>
+
+              <article class="product-card" data-category="social" data-seller="vendor" data-price="35" data-name="Social Media Growth Consultation">
+                <div class="product-image product-image-social">
+                  <span class="product-category-tag">SOCIAL MEDIA</span>
+                  <div class="product-art-symbol">◎</div>
+                  <span class="product-art-caption">BUILD YOUR PRESENCE</span>
+                </div>
+                <div class="product-details">
+                  <div class="product-meta"><span>Verified vendor</span><span class="seller-type">Independent seller</span></div>
+                  <h3>Growth Consultation</h3>
+                  <p>One-to-one guidance on content strategy and legitimate audience development.</p>
+                  <div class="product-bottom"><strong>$35.00</strong><a href="product-details.html?product=growth-consultation">View details ↗</a></div>
+                </div>
+              </article>
+
+            </div>
+
+            <div class="empty-results" id="emptyResults" hidden>
+              <span>⌕</span>
+              <h3>No matching products</h3>
+              <p>Try another search or clear your filters.</p>
+              <button class="button button-dark" id="resetSearch">Show all products</button>
+            </div>
+
+            <div class="market-disclaimer">
+              <strong>Demonstration catalogue:</strong> These listings and prices are examples for interface development. Live inventory, seller verification and actual checkout will be connected later.
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="seller-cta">
+      <div class="container seller-cta-inner">
+        <div>
+          <span class="section-kicker">SELL ON D'JIGSGIGS</span>
+          <h2>Have something valuable to offer?</h2>
+          <p>Apply to become a seller and reach customers through our growing digital marketplace.</p>
+        </div>
+        <a href="seller-register.html" class="button button-primary">Become a seller ↗</a>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-main">
+      <div class="footer-brand">
+        <a href="../index.html" class="brand"><span class="brand-mark">D<span>.</span></span><span>D'jigsgigs</span></a>
+        <p>Your digital world, connected. Discover products, exchange opportunities and services built for the digital economy.</p>
+      </div>
+      <div class="footer-column"><h4>Explore</h4><a href="marketplace.html">Marketplace</a><a href="giftcards.html">Gift cards</a><a href="growth-studio.html">Growth Studio</a><a href="rewards.html">Rewards</a></div>
+      <div class="footer-column"><h4>Account</h4><a href="login.html">Log in</a><a href="register.html">Create account</a><a href="dashboard.html">My dashboard</a><a href="seller-register.html">Become a seller</a></div>
+      <div class="footer-column"><h4>Company</h4><a href="about.html">About us</a><a href="contact.html">Contact</a><a href="faq.html">Help centre</a><a href="terms.html">Terms and policies</a></div>
+    </div>
+    <div class="container footer-bottom">
+      <span>© <span id="currentYear"></span> D'jigsgigs. All rights reserved.</span>
+      <span>Built for a connected digital world.</span>
+    </div>
+  </footer>
+
+  <script src="../script.js"></script>
+  <script src="../js/marketplace.js"></script>
+</body>
+</html>
