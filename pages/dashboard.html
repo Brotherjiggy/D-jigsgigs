@@ -1,0 +1,477 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Manage your D'jigsgigs account, wallet, orders and rewards.">
+  <title>My Dashboard | D'jigsgigs</title>
+
+  <link rel="stylesheet" href="../style.css">
+  <link rel="stylesheet" href="../css/dashboard.css">
+</head>
+
+<body class="dashboard-body">
+
+<div class="dashboard-layout">
+
+  <!-- SIDEBAR -->
+  <aside class="dashboard-sidebar" id="dashboardSidebar">
+
+    <a href="../index.html" class="dashboard-brand">
+      <img src="../assets/djigsgigs-logo.png" alt="D'jigsgigs logo">
+      <span>D'jigs<strong>gigs</strong></span>
+    </a>
+
+    <div class="sidebar-account">
+      <div class="account-avatar" id="sidebarAvatar">JD</div>
+      <div>
+        <strong id="sidebarName">John Doe</strong>
+        <span>Customer account</span>
+      </div>
+    </div>
+
+    <div class="sidebar-label">MAIN MENU</div>
+
+    <nav class="dashboard-nav">
+
+      <a href="dashboard.html" class="dashboard-nav-link active">
+        <span class="nav-icon">▦</span>
+        Overview
+      </a>
+
+      <a href="marketplace.html" class="dashboard-nav-link">
+        <span class="nav-icon">◇</span>
+        Marketplace
+      </a>
+
+      <a href="#orders" class="dashboard-nav-link">
+        <span class="nav-icon">▤</span>
+        My orders
+      </a>
+
+      <a href="#giftcards" class="dashboard-nav-link">
+        <span class="nav-icon">▣</span>
+        Gift card activity
+      </a>
+
+      <a href="#wallet" class="dashboard-nav-link">
+        <span class="nav-icon">◈</span>
+        My wallet
+      </a>
+
+      <a href="rewards.html" class="dashboard-nav-link">
+        <span class="nav-icon">✦</span>
+        Rewards
+      </a>
+
+    </nav>
+
+    <div class="sidebar-label secondary-label">ACCOUNT</div>
+
+    <nav class="dashboard-nav">
+      <a href="#profile" class="dashboard-nav-link">
+        <span class="nav-icon">◎</span>
+        My profile
+      </a>
+
+      <a href="#security" class="dashboard-nav-link">
+        <span class="nav-icon">⌑</span>
+        Security
+      </a>
+    </nav>
+
+    <div class="sidebar-bottom">
+      <div class="sidebar-help">
+        <span>Need assistance?</span>
+        <p>We're here to help you.</p>
+        <a href="contact.html">Contact support ↗</a>
+      </div>
+
+      <a href="login.html" class="sidebar-logout">
+        <span>↪</span> Sign out
+      </a>
+    </div>
+
+  </aside>
+
+  <!-- MAIN CONTENT -->
+  <main class="dashboard-main">
+
+    <header class="dashboard-topbar">
+
+      <div class="topbar-left">
+        <button
+          class="sidebar-toggle"
+          id="sidebarToggle"
+          type="button"
+          aria-label="Toggle dashboard navigation"
+          aria-expanded="false"
+        >☰</button>
+
+        <div>
+          <span class="topbar-overline">CUSTOMER SPACE</span>
+          <h1>My Dashboard</h1>
+        </div>
+      </div>
+
+      <div class="topbar-right">
+        <button class="notification-button" type="button" aria-label="Notifications">
+          ♧
+          <span></span>
+        </button>
+
+        <div class="topbar-user">
+          <div class="account-avatar small-avatar" id="topbarAvatar">JD</div>
+          <div>
+            <strong id="topbarName">John Doe</strong>
+            <span>Member</span>
+          </div>
+        </div>
+      </div>
+
+    </header>
+
+    <div class="dashboard-content">
+
+      <!-- WELCOME -->
+      <section class="welcome-banner">
+        <div>
+          <span class="welcome-eyebrow">YOUR DIGITAL CONTROL CENTRE</span>
+          <h2>Welcome back, <span id="welcomeName">John</span>!</h2>
+          <p>
+            Your account, your opportunities.
+            Here's what's happening with your D'jigsgigs experience.
+          </p>
+        </div>
+
+        <div class="welcome-decoration">
+          <span>✦</span>
+          <small>MOVE DIFFERENT.</small>
+        </div>
+      </section>
+
+      <!-- OVERVIEW -->
+      <section class="overview-section">
+
+        <div class="dashboard-section-heading">
+          <div>
+            <span class="section-overline">AT A GLANCE</span>
+            <h2>Your account overview</h2>
+          </div>
+          <span class="demo-indicator">DEMO ACCOUNT</span>
+        </div>
+
+        <div class="overview-grid">
+
+          <article class="overview-card wallet-overview">
+            <div class="overview-card-top">
+              <span>Wallet balance</span>
+              <span class="overview-icon">◈</span>
+            </div>
+
+            <h3 id="walletBalance">$250.00</h3>
+            <p>Illustrative available balance</p>
+
+            <a href="#wallet">View wallet ↗</a>
+          </article>
+
+          <article class="overview-card">
+            <div class="overview-card-top">
+              <span>Total orders</span>
+              <span class="overview-icon">▤</span>
+            </div>
+
+            <h3 id="totalOrders">12</h3>
+            <p>Orders placed on the platform</p>
+
+            <a href="#orders">View orders ↗</a>
+          </article>
+
+          <article class="overview-card">
+            <div class="overview-card-top">
+              <span>Pending orders</span>
+              <span class="overview-icon">◷</span>
+            </div>
+
+            <h3 id="pendingOrders">02</h3>
+            <p>Orders awaiting completion</p>
+
+            <a href="#orders">Track orders ↗</a>
+          </article>
+
+          <article class="overview-card">
+            <div class="overview-card-top">
+              <span>Reward points</span>
+              <span class="overview-icon">✦</span>
+            </div>
+
+            <h3 id="rewardPoints">2,450</h3>
+            <p>Available demo reward points</p>
+
+            <a href="rewards.html">Explore rewards ↗</a>
+          </article>
+
+        </div>
+
+      </section>
+
+      <!-- QUICK ACTIONS -->
+      <section class="quick-actions-section">
+
+        <div class="dashboard-section-heading">
+          <div>
+            <span class="section-overline">SHORTCUTS</span>
+            <h2>What would you like to do?</h2>
+          </div>
+        </div>
+
+        <div class="quick-actions-grid">
+
+          <a href="marketplace.html" class="quick-action">
+            <span>🛍</span>
+            <strong>Explore marketplace</strong>
+            <small>Discover digital products</small>
+            <b>↗</b>
+          </a>
+
+          <a href="#wallet" class="quick-action">
+            <span>◈</span>
+            <strong>Manage wallet</strong>
+            <small>View wallet activity</small>
+            <b>↗</b>
+          </a>
+
+          <a href="giftcards.html" class="quick-action">
+            <span>🎁</span>
+            <strong>Gift card exchange</strong>
+            <small>Explore exchange options</small>
+            <b>↗</b>
+          </a>
+
+          <a href="rewards.html" class="quick-action">
+            <span>✦</span>
+            <strong>My rewards</strong>
+            <small>Discover member benefits</small>
+            <b>↗</b>
+          </a>
+
+        </div>
+
+      </section>
+
+      <!-- ORDERS AND WALLET -->
+      <section class="dashboard-columns">
+
+        <article class="dashboard-panel orders-panel" id="orders">
+
+          <div class="panel-heading">
+            <div>
+              <span class="section-overline">PURCHASE ACTIVITY</span>
+              <h2>Recent orders</h2>
+            </div>
+
+            <a href="marketplace.html">Shop more ↗</a>
+          </div>
+
+          <div class="orders-list" id="ordersList">
+
+            <div class="order-item">
+              <div class="order-product-icon">🛡</div>
+              <div class="order-description">
+                <strong>Premium VPN Subscription</strong>
+                <span>Order #DJG-1042</span>
+              </div>
+              <div class="order-meta">
+                <strong>$12.00</strong>
+                <span class="order-status completed">Completed</span>
+              </div>
+            </div>
+
+            <div class="order-item">
+              <div class="order-product-icon">☎</div>
+              <div class="order-description">
+                <strong>Business VoIP Package</strong>
+                <span>Order #DJG-1041</span>
+              </div>
+              <div class="order-meta">
+                <strong>$18.00</strong>
+                <span class="order-status pending">Processing</span>
+              </div>
+            </div>
+
+            <div class="order-item">
+              <div class="order-product-icon">📦</div>
+              <div class="order-description">
+                <strong>Digital Productivity Bundle</strong>
+                <span>Order #DJG-1039</span>
+              </div>
+              <div class="order-meta">
+                <strong>$25.00</strong>
+                <span class="order-status completed">Completed</span>
+              </div>
+            </div>
+
+          </div>
+
+        </article>
+
+        <article class="dashboard-panel wallet-panel" id="wallet">
+
+          <div class="panel-heading">
+            <div>
+              <span class="section-overline">FINANCIAL SPACE</span>
+              <h2>My wallet</h2>
+            </div>
+            <span class="wallet-symbol">◈</span>
+          </div>
+
+          <div class="wallet-balance-box">
+            <span>Available balance</span>
+            <h3>$250.00</h3>
+            <small>Illustrative USD balance</small>
+          </div>
+
+          <div class="wallet-actions">
+            <button type="button" id="depositButton">
+              + Deposit
+            </button>
+
+            <button type="button" id="withdrawButton">
+              ↗ Withdraw
+            </button>
+          </div>
+
+          <div class="wallet-notice" id="walletNotice">
+            Wallet transactions will be enabled after secure payment integration.
+          </div>
+
+        </article>
+
+      </section>
+
+      <!-- GIFT CARDS -->
+      <section class="dashboard-panel giftcard-panel" id="giftcards">
+
+        <div class="panel-heading">
+          <div>
+            <span class="section-overline">GIFT CARD CENTRE</span>
+            <h2>Recent gift card activity</h2>
+          </div>
+
+          <a href="redeem-giftcard.html">Submit gift card ↗</a>
+        </div>
+
+        <div class="giftcard-summary">
+
+          <div>
+            <span class="giftcard-brand-icon"></span>
+            <div>
+              <strong>Apple Gift Card</strong>
+              <small>Reference: DJG-GC1024</small>
+            </div>
+          </div>
+
+          <strong>$100.00</strong>
+
+          <span class="order-status pending">Under review</span>
+
+        </div>
+
+        <div class="giftcard-summary">
+
+          <div>
+            <span class="giftcard-brand-icon">A</span>
+            <div>
+              <strong>Amazon Gift Card</strong>
+              <small>Reference: DJG-GC1018</small>
+            </div>
+          </div>
+
+          <strong>$50.00</strong>
+
+          <span class="order-status completed">Completed</span>
+
+        </div>
+
+      </section>
+
+      <!-- REWARDS -->
+      <section class="rewards-dashboard-card">
+
+        <div class="rewards-dashboard-copy">
+          <span class="section-overline">YOUR MEMBERSHIP</span>
+          <h2>Silver Member <span>◆</span></h2>
+          <p>Keep engaging and unlock your next membership level.</p>
+
+          <div class="membership-progress">
+            <div>
+              <span>Progress to Gold</span>
+              <strong>61%</strong>
+            </div>
+            <div class="membership-progress-track">
+              <span></span>
+            </div>
+            <small>1,550 points to your next level.</small>
+          </div>
+
+          <a href="rewards.html">Explore membership benefits ↗</a>
+        </div>
+
+        <div class="rewards-dashboard-symbol">✦</div>
+
+      </section>
+
+      <!-- ACCOUNT PROFILE -->
+      <section class="dashboard-panel profile-panel" id="profile">
+
+        <div class="panel-heading">
+          <div>
+            <span class="section-overline">ACCOUNT DETAILS</span>
+            <h2>My profile</h2>
+          </div>
+          <span class="profile-demo-label">DEMO INFORMATION</span>
+        </div>
+
+        <div class="profile-information">
+
+          <div>
+            <span>Full name</span>
+            <strong id="profileName">John Doe</strong>
+          </div>
+
+          <div>
+            <span>Email address</span>
+            <strong id="profileEmail">john@example.com</strong>
+          </div>
+
+          <div>
+            <span>Account type</span>
+            <strong>Customer</strong>
+          </div>
+
+          <div>
+            <span>Membership</span>
+            <strong>Silver</strong>
+          </div>
+
+        </div>
+
+      </section>
+
+      <footer class="dashboard-footer">
+        <span>© <span id="dashboardYear"></span> D'jigsgigs</span>
+        <span>Move different. Experience more.</span>
+      </footer>
+
+    </div>
+
+  </main>
+
+</div>
+
+<div class="dashboard-overlay" id="dashboardOverlay"></div>
+
+<script src="../js/dashboard.js"></script>
+</body>
+</html>
