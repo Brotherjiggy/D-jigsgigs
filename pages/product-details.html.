@@ -1,0 +1,242 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <title>Product Details | D'jigsgigs</title>
+
+  <link rel="stylesheet" href="../style.css">
+  <link rel="stylesheet" href="../css/product-details.css">
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet">
+</head>
+
+<body>
+
+<header class="site-header">
+  <div class="container header-inner">
+    <a href="../index.html" class="logo">D'jigs<span>gigs</span></a>
+
+    <nav class="main-nav">
+      <a href="../index.html">Home</a>
+      <a href="marketplace.html">Marketplace</a>
+      <a href="giftcards.html">Gift Cards</a>
+      <a href="growth-studio.html">Growth Studio</a>
+      <a href="rewards.html">Rewards</a>
+    </nav>
+
+    <div class="header-actions">
+      <a href="login.html" class="btn btn-outline">Sign in</a>
+      <a href="register.html" class="btn btn-primary">Get started</a>
+    </div>
+  </div>
+</header>
+
+<main class="product-page">
+
+  <div class="container">
+
+    <div class="breadcrumb">
+      <a href="../index.html">Home</a>
+      <span>/</span>
+      <a href="marketplace.html">Marketplace</a>
+      <span>/</span>
+      <span>Product details</span>
+    </div>
+
+    <section class="product-layout">
+
+      <div class="product-gallery">
+        <div class="main-product-image">
+          <div class="product-image-placeholder">
+            <span>VPN</span>
+            <p>Premium Digital Protection</p>
+          </div>
+        </div>
+
+        <div class="image-thumbnails">
+          <div class="thumbnail active">VPN</div>
+          <div class="thumbnail">Secure</div>
+          <div class="thumbnail">Premium</div>
+        </div>
+      </div>
+
+      <div class="product-information">
+
+        <div class="product-labels">
+          <span class="product-category">Digital subscription</span>
+          <span class="availability">Available</span>
+        </div>
+
+        <h1>Premium VPN Subscription</h1>
+
+        <p class="product-description">
+          Enjoy a secure and private internet experience with a
+          premium VPN subscription. Designed for everyday browsing,
+          online privacy and secure connections.
+        </p>
+
+        <div class="product-rating">
+          <span>★★★★★</span>
+          <small>Demo product listing</small>
+        </div>
+
+        <div class="product-price">
+          <span class="price">$12.00</span>
+          <span class="price-period">/ month</span>
+        </div>
+
+        <div class="seller-information">
+          <div class="seller-avatar">DJ</div>
+          <div>
+            <strong>D'jigsgigs Store</strong>
+            <p>Official platform listing</p>
+          </div>
+          <span class="seller-badge">Platform store</span>
+        </div>
+
+        <div class="product-options">
+
+          <label for="subscription">Subscription duration</label>
+
+          <select id="subscription">
+            <option value="12">1 Month — $12</option>
+            <option value="33">3 Months — $33</option>
+            <option value="60">6 Months — $60</option>
+            <option value="108">12 Months — $108</option>
+          </select>
+
+          <label for="quantity">Quantity</label>
+
+          <div class="quantity-control">
+            <button type="button" id="decrease">−</button>
+            <input type="number" id="quantity" value="1" min="1" max="10">
+            <button type="button" id="increase">+</button>
+          </div>
+
+        </div>
+
+        <div class="purchase-summary">
+          <span>Estimated total</span>
+          <strong id="totalPrice">$12.00</strong>
+        </div>
+
+        <div class="purchase-actions">
+          <button class="btn btn-primary" id="addToCart">
+            Add to cart
+          </button>
+
+          <button class="btn btn-outline" id="buyNow">
+            Purchase preview
+          </button>
+        </div>
+
+        <p class="demo-notice">
+          Demo listing: purchases are not processed and no payment
+          will be collected at this stage.
+        </p>
+
+        <div class="trust-information">
+          <div>✓ Secure checkout planned</div>
+          <div>✓ Customer support</div>
+          <div>✓ Digital delivery subject to availability</div>
+        </div>
+
+      </div>
+
+    </section>
+
+    <section class="product-details-section">
+
+      <div class="details-tabs">
+        <button class="tab active" data-tab="description">Description</button>
+        <button class="tab" data-tab="specifications">Specifications</button>
+        <button class="tab" data-tab="delivery">Delivery</button>
+      </div>
+
+      <div class="tab-content active" id="description">
+        <h2>About this product</h2>
+        <p>
+          This listing represents a digital VPN subscription.
+          Customers will be able to review supported devices,
+          subscription duration, provider information and regional
+          availability before completing an order.
+        </p>
+      </div>
+
+      <div class="tab-content" id="specifications">
+        <h2>Product specifications</h2>
+        <ul>
+          <li>Product type: Digital subscription</li>
+          <li>Category: VPN services</li>
+          <li>Billing: Subscription-based</li>
+          <li>Availability: Subject to provider and regional support</li>
+          <li>Delivery: Digital activation details</li>
+        </ul>
+      </div>
+
+      <div class="tab-content" id="delivery">
+        <h2>Delivery information</h2>
+        <p>
+          Digital delivery instructions will be provided after a
+          successful order once the platform's order and payment
+          systems are connected.
+        </p>
+      </div>
+
+    </section>
+
+    <section class="related-products">
+      <div class="section-heading">
+        <div>
+          <span class="eyebrow">DISCOVER MORE</span>
+          <h2>Related products</h2>
+        </div>
+
+        <a href="marketplace.html">Explore marketplace →</a>
+      </div>
+
+      <div class="related-grid">
+
+        <article class="related-card">
+          <div class="related-image">VOIP</div>
+          <h3>Business VoIP Subscription</h3>
+          <p>$18.00</p>
+          <a href="marketplace.html">Explore product</a>
+        </article>
+
+        <article class="related-card">
+          <div class="related-image">DIGITAL</div>
+          <h3>Productivity Bundle</h3>
+          <p>$25.00</p>
+          <a href="marketplace.html">Explore product</a>
+        </article>
+
+        <article class="related-card">
+          <div class="related-image">GROW</div>
+          <h3>Growth Consultation</h3>
+          <p>$35.00</p>
+          <a href="marketplace.html">Explore product</a>
+        </article>
+
+      </div>
+    </section>
+
+  </div>
+
+</main>
+
+<footer class="site-footer">
+  <div class="container">
+    <p>© <span id="currentYear"></span> D'jigsgigs. All rights reserved.</p>
+  </div>
+</footer>
+
+<script src="../script.js"></script>
+<script src="../js/product-details.js"></script>
+
+</body>
+</html>
