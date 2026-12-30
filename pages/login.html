@@ -1,0 +1,119 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Sign in to your D'jigsgigs account.">
+  <title>Sign In | D'jigsgigs</title>
+  <link rel="stylesheet" href="../style.css">
+  <link rel="stylesheet" href="../css/auth.css">
+</head>
+<body class="auth-body">
+
+  <main class="auth-layout">
+
+    <section class="auth-visual">
+      <a href="../index.html" class="auth-brand">
+        <img src="../assets/djigsgigs-logo.png" alt="D'jigsgigs logo">
+        <span>D'jigs<strong>gigs</strong></span>
+      </a>
+
+      <div class="auth-visual-content">
+        <span class="eyebrow">WELCOME BACK</span>
+        <h1>Your next opportunity is <span>waiting.</span></h1>
+        <p>
+          Pick up where you left off. Your digital marketplace
+          experience starts here.
+        </p>
+
+        <div class="auth-feature-list">
+          <div>✦ Access your account</div>
+          <div>✦ Follow your orders and transactions</div>
+          <div>✦ Manage your rewards and wallet</div>
+        </div>
+      </div>
+
+      <span class="auth-side-note">D'JIGSGIGS — MOVE DIFFERENT.</span>
+    </section>
+
+    <section class="auth-form-side">
+
+      <div class="auth-mobile-brand">
+        <a href="../index.html">
+          <img src="../assets/djigsgigs-logo.png" alt="D'jigsgigs logo">
+          D'jigsgigs
+        </a>
+      </div>
+
+      <div class="auth-form-container">
+
+        <div class="auth-heading">
+          <span class="eyebrow">YOUR ACCOUNT</span>
+          <h2>Welcome back.</h2>
+          <p>Enter your details to continue.</p>
+        </div>
+
+        <form id="loginForm" novalidate>
+
+          <div class="auth-field">
+            <label for="loginEmail">Email address</label>
+            <input
+              type="email"
+              id="loginEmail"
+              name="email"
+              placeholder="Enter your email"
+              autocomplete="email"
+              required
+            >
+            <small class="field-error" id="loginEmailError"></small>
+          </div>
+
+          <div class="auth-field">
+            <div class="password-label-row">
+              <label for="loginPassword">Password</label>
+              <a href="forgot-password.html">Forgot password?</a>
+            </div>
+
+            <div class="password-wrapper">
+              <input
+                type="password"
+                id="loginPassword"
+                name="password"
+                placeholder="Enter your password"
+                autocomplete="current-password"
+                required
+              >
+              <button type="button" class="password-toggle" data-target="loginPassword">
+                Show
+              </button>
+            </div>
+
+            <small class="field-error" id="loginPasswordError"></small>
+          </div>
+
+          <button type="submit" class="auth-submit">
+            Sign in <span>↗</span>
+          </button>
+
+          <div class="auth-feedback" id="loginFeedback" aria-live="polite"></div>
+
+        </form>
+
+        <p class="auth-switch">
+          New to D'jigsgigs?
+          <a href="register.html">Create an account</a>
+        </p>
+
+        <p class="auth-demo-note">
+          Secure sign-in will be activated after backend authentication is connected.
+        </p>
+
+      </div>
+    </section>
+
+  </main>
+
+  <script src="../js/auth.js"></script>
+</body>
+</html>
