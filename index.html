@@ -19,36 +19,73 @@
     <button class="announcement-close" aria-label="Close announcement">×</button>
   </div>
 
-  <header class="site-header">
-    <div class="container nav-container">
-      <a href="index.html" class="brand" aria-label="D'jigsgigs home">
-        <span class="brand-mark">D<span>.</span></span>
-        <span>D'jigsgigs</span>
+  
+<header class="site-header" id="siteHeader">
+
+  <div class="nav-progress" id="navProgress"></div>
+
+  <div class="container header-inner">
+
+    <a href="index.html" class="logo">
+      D'jigs<span>gigs</span>
+      <span class="logo-orbit"></span>
+    </a>
+
+    <nav class="main-nav" id="mainNav">
+
+      <a href="index.html" class="nav-link">Home</a>
+
+      <a href="pages/marketplace.html" class="nav-link">
+        Marketplace
       </a>
 
-      <button class="menu-toggle" id="menuToggle" aria-label="Open navigation" aria-expanded="false">
-        <span></span><span></span><span></span>
-      </button>
+      <a href="pages/giftcards.html" class="nav-link">
+        Gift Cards
+      </a>
 
-      <nav class="main-nav" id="mainNav">
-        <a href="#how-it-works">How it works</a>
+      <a href="pages/growth-studio.html" class="nav-link">
+        Growth Studio
+      </a>
 
-  <a href="index.html">Home</a>
-  <a href="pages/marketplace.html">Marketplace</a>
-  <a href="pages/giftcards.html">Gift Cards</a>
-  <a href="pages/redeem-giftcard.html">Redeem Gift Card</a>
-  <a href="pages/growth-studio.html">Growth Studio</a>
-  <a href="pages/rewards.html">Rewards</a>
-</nav>
+      <a href="pages/rewards.html" class="nav-link">
+        Rewards
+      </a>
 
+      <a href="pages/about.html" class="nav-link mobile-only-link">
+        About
+      </a>
 
+    </nav>
 
-      <div class="nav-actions">
-        <a class="login-link" href="pages/login.html">Log in</a>
-        <a class="button button-small button-primary" href="pages/register.html">Get started <span>↗</span></a>
-      </div>
+    <div class="header-actions">
+
+      <a href="pages/login.html" class="nav-login">
+        Sign in
+      </a>
+
+      <a href="pages/register.html" class="nav-join">
+        Join D'jigsgigs
+        <span>↗</span>
+      </a>
+
     </div>
-  </header>
+
+    <button
+      class="menu-toggle"
+      id="menuToggle"
+      aria-label="Open navigation menu"
+      aria-expanded="false"
+      type="button"
+    >
+      <span></span>
+      <span></span>
+      <span></span>
+    </button>
+
+  </div>
+
+</header>
+
 
   <main>
     <section class="hero">
