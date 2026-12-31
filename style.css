@@ -18,7 +18,7 @@
 
 * {
   margin: 0;
-  padding: 0;
+  padding: 0; 
   box-sizing: border-box;
 }
 
@@ -2185,4 +2185,32 @@ body {
   border-radius: 50%;
   background: #b6ff4a;
   box-shadow: 0 0 12px rgba(182,255,74,.7);
+}
+.site-header .logo {
+  display: flex;
+  align-items: center;
+  gap: 9px;
+  text-decoration: none;
+  flex-shrink: 0;
+}
+
+.site-header .logo-image {
+  width: 36px;
+  height: 36px;
+  max-width: 36px;
+  object-fit: contain;
+  display: block;
+  flex-shrink: 0;
+}
+
+.site-header .logo-text {
+  color: #ffffff;
+  font-family: "Space Grotesk", sans-serif;
+  font-size: 20px;
+  font-weight: 700;
+  white-space: nowrap;
+}
+
+.site-header .logo-text span {
+  color: #b6ff4a;
 }
