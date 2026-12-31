@@ -2143,3 +2143,46 @@ body {
     animation: none;
   }
 }
+
+/* D'JIGSGIGS BRAND LOGO */
+
+.site-header .logo {
+  display: flex;
+  align-items: center;
+  position: relative;
+  gap: 10px;
+  flex-shrink: 0;
+  text-decoration: none;
+}
+
+.site-header .logo-image {
+  display: block;
+  width: 43px;
+  height: 43px;
+  object-fit: contain;
+  flex-shrink: 0;
+}
+
+.site-header .logo-text {
+  color: #ffffff;
+  font-family: "Space Grotesk", sans-serif;
+  font-size: 20px;
+  font-weight: 700;
+  letter-spacing: -1px;
+  white-space: nowrap;
+}
+
+.site-header .logo-text > span {
+  color: #b6ff4a;
+}
+
+.site-header .logo-orbit {
+  position: absolute;
+  width: 9px;
+  height: 9px;
+  top: -4px;
+  right: -7px;
+  border-radius: 50%;
+  background: #b6ff4a;
+  box-shadow: 0 0 12px rgba(182,255,74,.7);
+}
